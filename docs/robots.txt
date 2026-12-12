@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://bdo05.github.io/keyscape/sitemap.xml
